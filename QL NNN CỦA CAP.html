@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic: Quản lý Cư trú Người Nước Ngoài tại Cấp Cơ sở</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0F4F8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .kpi-card {
+            background-color: #FFFFFF;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .kpi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+        .kpi-number {
+            font-size: 3.75rem;
+            font-weight: 900;
+            line-height: 1;
+        }
+        .flowchart-step {
+            background-color: #FFFFFF;
+            border-left: 4px solid;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+        }
+        .flowchart-arrow {
+            text-align: center;
+            font-size: 2rem;
+            color: #94A3B8;
+            margin: -0.5rem 0;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#003F5C] mb-4">Quy Trình Quản Lý Cư Trú Người Nước Ngoài</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Tổng quan hệ thống pháp luật và vai trò của Công an cấp Phường, Xã, Thị trấn trong việc đảm bảo an ninh trật tự và quản lý hành chính.</p>
+        </header>
+
+        <main class="space-y-12">
+
+            <section id="legal-framework">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-[#003F5C] mb-4 text-center">Nền Tảng Pháp Lý Trọng Yếu</h2>
+                    <p class="text-center text-gray-600 mb-8">Hệ thống quản lý được xây dựng trên một khung pháp lý chặt chẽ, bắt đầu từ Luật của Quốc hội và được chi tiết hóa bởi các Thông tư của Bộ Công an.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="text-center p-6 bg-blue-50 rounded-lg">
+                            <div class="text-5xl font-black text-[#003F5C]">47</div>
+                            <h3 class="font-bold mt-2 text-lg text-[#003F5C]">Luật số 47/2014/QH13</h3>
+                            <p class="text-sm text-gray-600 mt-1">Văn bản gốc, đặt nền móng cho toàn bộ hệ thống quản lý nhập cảnh và cư trú.</p>
+                        </div>
+                        <div class="text-center p-6 bg-blue-50 rounded-lg">
+                            <div class="text-5xl font-black text-[#FFA600]">53</div>
+                            <h3 class="font-bold mt-2 text-lg text-[#003F5C]">Thông tư 53/2016/TT-BCA</h3>
+                            <p class="text-sm text-gray-600 mt-1">Hướng dẫn chi tiết cách thức khai báo và tiếp nhận thông tin tạm trú.</p>
+                        </div>
+                        <div class="text-center p-6 bg-blue-50 rounded-lg">
+                            <div class="text-5xl font-black text-[#FF6361]">144</div>
+                            <h3 class="font-bold mt-2 text-lg text-[#003F5C]">Nghị định 144/2021/NĐ-CP</h3>
+                            <p class="text-sm text-gray-600 mt-1">Quy định các mức xử phạt vi phạm hành chính liên quan đến an ninh, trật tự.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reporting-obligation">
+                 <h2 class="text-2xl font-bold text-[#003F5C] mb-6 text-center">Nghĩa Vụ Khai Báo Tạm Trú</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="kpi-card">
+                        <div class="kpi-number text-[#FF6361]">12h</div>
+                        <p class="text-xl font-semibold text-gray-700 mt-2">Thời Hạn Khai Báo</p>
+                        <p class="text-gray-500 mt-1">Là thời gian tối đa để cơ sở lưu trú phải hoàn thành khai báo tạm trú cho người nước ngoài kể từ khi họ đến. (24 giờ đối với vùng sâu, vùng xa).</p>
+                    </div>
+                    <div class="kpi-card">
+                         <div class="kpi-number text-[#FFA600]">24/7</div>
+                        <p class="text-xl font-semibold text-gray-700 mt-2">Tiếp Nhận Liên Tục</p>
+                        <p class="text-gray-500 mt-1">Công an cấp xã có trách nhiệm tổ chức tiếp nhận thông tin khai báo tạm trú 24 giờ mỗi ngày, 7 ngày mỗi tuần, kể cả ngày lễ, Tết.</p>
+                    </div>
+                </div>
+                 <div class="mt-8 bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h3 class="text-xl font-bold text-[#003F5C] mb-4 text-center">Phân định Trách nhiệm Rõ ràng</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-center">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-2xl mb-2">👤</p>
+                            <h4 class="font-semibold text-lg">Người Nước Ngoài</h4>
+                            <p class="text-gray-600">Có nghĩa vụ xuất trình hộ chiếu, thị thực và các giấy tờ liên quan cho cơ sở lưu trú để thực hiện khai báo.</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <p class="text-2xl mb-2">🏨</p>
+                            <h4 class="font-semibold text-lg">Cơ Sở Lưu Trú</h4>
+                            <p class="text-gray-600">Chịu trách nhiệm chính trong việc thu thập thông tin và khai báo với Công an cấp xã trong thời hạn quy định.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="police-role">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-6 text-center">Vai Trò Của Công An Cấp Xã</h2>
+                <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">Công an cấp xã là lực lượng tuyến đầu, đóng vai trò then chốt trong việc tiếp nhận thông tin, quản lý địa bàn và đảm bảo việc tuân thủ pháp luật về cư trú.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-[#003F5C]">Tiếp Nhận Trực Tiếp</h3>
+                        <p class="text-gray-600 mt-2">Là đầu mối nhận phiếu khai báo tạm trú (Mẫu NA17), kiểm tra tính hợp lệ và xác nhận thông tin.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-[#003F5C]">Quản Lý Dữ Liệu</h3>
+                        <p class="text-gray-600 mt-2">Cập nhật thông tin vào hệ thống cơ sở dữ liệu quốc gia, đảm bảo tính liên thông và chính xác.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-[#003F5C]">Kiểm Tra Cư Trú</h3>
+                        <p class="text-gray-600 mt-2">Có thẩm quyền kiểm tra định kỳ và đột xuất tại các cơ sở lưu trú để phát hiện vi phạm.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="flowchart">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-6 text-center">Luồng Quy Trình Khai Báo Thủ Công (Mẫu NA17)</h2>
+                <div class="max-w-2xl mx-auto">
+                    <div class="flowchart-step" style="border-color: #003F5C;">
+                        <h4 class="font-bold text-lg">Bước 1: Người nước ngoài đến cơ sở lưu trú</h4>
+                        <p class="text-gray-600">Người nước ngoài xuất trình hộ chiếu và giấy tờ cư trú hợp lệ cho người quản lý.</p>
+                    </div>
+                    <div class="flowchart-arrow">↓</div>
+                    <div class="flowchart-step" style="border-color: #58508D;">
+                        <h4 class="font-bold text-lg">Bước 2: Cơ sở lưu trú điền Phiếu NA17</h4>
+                        <p class="text-gray-600">Người quản lý điền đầy đủ, chính xác thông tin của người nước ngoài vào Phiếu khai báo tạm trú.</p>
+                    </div>
+                    <div class="flowchart-arrow">↓</div>
+                    <div class="flowchart-step" style="border-color: #BC5090;">
+                        <h4 class="font-bold text-lg">Bước 3: Nộp tại Công an cấp xã</h4>
+                        <p class="text-gray-600">Trong vòng 12 giờ, mang phiếu đến nộp cho trực ban Công an phường, xã, thị trấn.</p>
+                    </div>
+                    <div class="flowchart-arrow">↓</div>
+                    <div class="flowchart-step" style="border-color: #FF6361;">
+                        <h4 class="font-bold text-lg">Bước 4: Công an kiểm tra và xác nhận</h4>
+                        <p class="text-gray-600">Cán bộ trực ban kiểm tra thông tin, yêu cầu bổ sung nếu cần, sau đó xác nhận và trả lại 1 liên cho cơ sở lưu trú.</p>
+                    </div>
+                    <div class="flowchart-arrow">↓</div>
+                     <div class="flowchart-step" style="border-color: #FFA600;">
+                        <h4 class="font-bold text-lg">Bước 5: Cập nhật và Lưu trữ</h4>
+                        <p class="text-gray-600">Thông tin được ghi vào sổ trực ban và cập nhật lên hệ thống dữ liệu quốc gia.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reporting-methods">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-6 text-center">So Sánh Các Phương Thức Khai Báo</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                        <h3 class="text-xl font-bold text-center text-[#003F5C] mb-4">Phân bổ Phương thức</h3>
+                        <p class="text-center text-gray-600 mb-6">Hệ thống pháp luật cho phép hai phương thức khai báo chính, tạo sự linh hoạt nhưng cũng đặt ra yêu cầu khác nhau cho các bên liên quan.</p>
+                        <div class="chart-container h-64 md:h-80">
+                            <canvas id="methodsChart"></canvas>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-md p-6 md:p-8 flex flex-col justify-center">
+                        <div>
+                            <h4 class="font-bold text-lg text-[#58508D]">📝 Khai báo Trực tiếp (Phiếu NA17)</h4>
+                            <p class="text-gray-600 mt-1 mb-4">Phù hợp cho hộ gia đình, cơ sở nhỏ lẻ. Quy trình đơn giản, không yêu cầu công nghệ nhưng tốn thời gian di chuyển.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#FFA600]">💻 Khai báo Điện tử</h4>
+                            <p class="text-gray-600 mt-1">Bắt buộc với khách sạn, khuyến khích cho các cơ sở khác. Nhanh chóng, tiện lợi nhưng yêu cầu thiết bị và tài khoản đăng ký.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-gray-200">
+            <p class="text-sm text-gray-500">&copy; 2025 Infographic được tạo dựa trên phân tích các văn bản pháp luật hiện hành của Việt Nam. Thông tin chỉ mang tính chất tham khảo.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function wrapText(label) {
+            const maxLength = 16;
+            if (label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+              return label.join(' ');
+            } else {
+              return label;
+            }
+        };
+
+        const methodsCtx = document.getElementById('methodsChart').getContext('2d');
+        new Chart(methodsCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Khai báo Trực tiếp (Phiếu NA17)', 'Khai báo qua Môi trường Điện tử'],
+                datasets: [{
+                    label: 'Phân bổ Phương thức',
+                    data: [45, 55],
+                    backgroundColor: [
+                        '#58508D',
+                        '#FFA600'
+                    ],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '60%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: {
+                                size: 14,
+                                family: "'Inter', sans-serif"
+                            },
+                            color: '#4B5563',
+                            padding: 20
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        },
+                        backgroundColor: '#003F5C',
+                        titleFont: {
+                            size: 14,
+                            weight: 'bold'
+                        },
+                        bodyFont: {
+                            size: 12
+                        },
+                        padding: 12,
+                        cornerRadius: 8
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
